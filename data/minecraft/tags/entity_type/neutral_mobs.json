@@ -1,0 +1,16 @@
+{
+  "values": [
+    "minecraft:wolf",
+    "minecraft:bee",
+    "minecraft:dolphin",
+    "minecraft:goat",
+    "minecraft:panda",
+    "minecraft:polar_bear",
+    "minecraft:spider",
+    "minecraft:cave_spider",
+    "minecraft:enderman",
+    "minecraft:zombified_piglin",
+    "minecraft:piglin",
+    "minecraft:iron_golem"
+  ]
+}
